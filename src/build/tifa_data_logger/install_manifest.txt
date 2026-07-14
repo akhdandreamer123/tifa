@@ -1,0 +1,16 @@
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/lib/tifa_data_logger/tifa_data_logger
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/ament_index/resource_index/package_run_dependencies/tifa_data_logger
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/ament_index/resource_index/parent_prefix_path/tifa_data_logger
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/ament_prefix_path.sh
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/ament_prefix_path.dsv
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/path.sh
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/path.dsv
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.bash
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.sh
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.zsh
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.dsv
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/package.dsv
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/ament_index/resource_index/packages/tifa_data_logger
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/cmake/tifa_data_loggerConfig.cmake
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/cmake/tifa_data_loggerConfig-version.cmake
+/home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/package.xml

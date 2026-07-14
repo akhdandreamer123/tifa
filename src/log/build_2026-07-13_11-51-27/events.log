@@ -1,0 +1,486 @@
+[0.000000] (-) TimerEvent: {}
+[0.008474] (-) JobUnselected: {'identifier': 'costmap_queue'}
+[0.008712] (-) JobUnselected: {'identifier': 'diffdrive_arduino'}
+[0.008854] (-) JobUnselected: {'identifier': 'dwb_core'}
+[0.008984] (-) JobUnselected: {'identifier': 'dwb_critics'}
+[0.009096] (-) JobUnselected: {'identifier': 'dwb_msgs'}
+[0.009201] (-) JobUnselected: {'identifier': 'dwb_plugins'}
+[0.009309] (-) JobUnselected: {'identifier': 'nav2_amcl'}
+[0.009429] (-) JobUnselected: {'identifier': 'nav2_behavior_tree'}
+[0.009554] (-) JobUnselected: {'identifier': 'nav2_behaviors'}
+[0.009692] (-) JobUnselected: {'identifier': 'nav2_bringup'}
+[0.009817] (-) JobUnselected: {'identifier': 'nav2_bt_navigator'}
+[0.009924] (-) JobUnselected: {'identifier': 'nav2_collision_monitor'}
+[0.010019] (-) JobUnselected: {'identifier': 'nav2_common'}
+[0.010111] (-) JobUnselected: {'identifier': 'nav2_constrained_smoother'}
+[0.010196] (-) JobUnselected: {'identifier': 'nav2_controller'}
+[0.010282] (-) JobUnselected: {'identifier': 'nav2_core'}
+[0.010376] (-) JobUnselected: {'identifier': 'nav2_costmap_2d'}
+[0.010463] (-) JobUnselected: {'identifier': 'nav2_dwb_controller'}
+[0.010551] (-) JobUnselected: {'identifier': 'nav2_graceful_controller'}
+[0.010656] (-) JobUnselected: {'identifier': 'nav2_lifecycle_manager'}
+[0.010751] (-) JobUnselected: {'identifier': 'nav2_map_server'}
+[0.010846] (-) JobUnselected: {'identifier': 'nav2_mppi_controller'}
+[0.010966] (-) JobUnselected: {'identifier': 'nav2_msgs'}
+[0.011069] (-) JobUnselected: {'identifier': 'nav2_navfn_planner'}
+[0.011160] (-) JobUnselected: {'identifier': 'nav2_planner'}
+[0.011247] (-) JobUnselected: {'identifier': 'nav2_regulated_pure_pursuit_controller'}
+[0.011343] (-) JobUnselected: {'identifier': 'nav2_rotation_shim_controller'}
+[0.011434] (-) JobUnselected: {'identifier': 'nav2_route'}
+[0.011520] (-) JobUnselected: {'identifier': 'nav2_rviz_plugins'}
+[0.011612] (-) JobUnselected: {'identifier': 'nav2_simple_commander'}
+[0.011709] (-) JobUnselected: {'identifier': 'nav2_smac_planner'}
+[0.011813] (-) JobUnselected: {'identifier': 'nav2_smoother'}
+[0.011917] (-) JobUnselected: {'identifier': 'nav2_system_tests'}
+[0.012024] (-) JobUnselected: {'identifier': 'nav2_theta_star_planner'}
+[0.012126] (-) JobUnselected: {'identifier': 'nav2_util'}
+[0.012227] (-) JobUnselected: {'identifier': 'nav2_velocity_smoother'}
+[0.012318] (-) JobUnselected: {'identifier': 'nav2_voxel_grid'}
+[0.012411] (-) JobUnselected: {'identifier': 'nav2_waypoint_follower'}
+[0.012504] (-) JobUnselected: {'identifier': 'nav_2d_msgs'}
+[0.012598] (-) JobUnselected: {'identifier': 'nav_2d_utils'}
+[0.012702] (-) JobUnselected: {'identifier': 'navigation2'}
+[0.012808] (-) JobUnselected: {'identifier': 'rf2o_laser_odometry'}
+[0.012910] (-) JobUnselected: {'identifier': 'rplidar_ros'}
+[0.013011] (-) JobUnselected: {'identifier': 'tifa_bot'}
+[0.013137] (-) JobUnselected: {'identifier': 'tifa_diagnostic_node'}
+[0.013251] (-) JobUnselected: {'identifier': 'tifa_gsheet_logger_v2'}
+[0.013345] (-) JobUnselected: {'identifier': 'tifa_robot_api'}
+[0.013429] (-) JobUnselected: {'identifier': 'tifa_ws_bridge'}
+[0.013535] (tifa_data_logger) JobQueued: {'identifier': 'tifa_data_logger', 'dependencies': OrderedDict()}
+[0.013659] (tifa_data_logger) JobStarted: {'identifier': 'tifa_data_logger'}
+[0.097459] (-) TimerEvent: {}
+[0.124267] (tifa_data_logger) JobProgress: {'identifier': 'tifa_data_logger', 'progress': 'cmake'}
+[0.131597] (tifa_data_logger) Command: {'cmd': ['/usr/bin/cmake', '/home/tifav1/tifav2_ws/src/tifa_data_logger', '-DCMAKE_INSTALL_PREFIX=/home/tifav1/tifav2_ws/src/install/tifa_data_logger'], 'cwd': '/home/tifav1/tifav2_ws/src/build/tifa_data_logger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tifav1'), ('SSH_CLIENT', '10.188.213.62 54198 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/tifav1/tifav2_ws/install/nav2_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller/lib:/home/tifav1/tifav2_ws/install/nav2_graceful_controller/lib:/home/tifav1/tifav2_ws/install/nav2_controller/lib:/home/tifav1/tifav2_ws/install/dwb_plugins/lib:/home/tifav1/tifav2_ws/install/dwb_critics/lib:/home/tifav1/tifav2_ws/install/dwb_core/lib:/home/tifav1/tifav2_ws/install/nav_2d_utils/lib:/home/tifav1/tifav2_ws/install/dwb_msgs/lib:/home/tifav1/tifav2_ws/install/nav_2d_msgs/lib:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower/lib:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner/lib:/home/tifav1/tifav2_ws/install/nav2_smac_planner/lib:/home/tifav1/tifav2_ws/install/nav2_route/lib:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller/lib:/home/tifav1/tifav2_ws/install/nav2_planner/lib:/home/tifav1/tifav2_ws/install/nav2_navfn_planner/lib:/home/tifav1/tifav2_ws/install/nav2_mppi_controller/lib:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_bt_navigator/lib:/home/tifav1/tifav2_ws/install/nav2_behaviors/lib:/home/tifav1/tifav2_ws/install/nav2_collision_monitor/lib:/home/tifav1/tifav2_ws/install/costmap_queue/lib:/home/tifav1/tifav2_ws/install/nav2_costmap_2d/lib:/home/tifav1/tifav2_ws/install/nav2_voxel_grid/lib:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins/lib:/home/tifav1/tifav2_ws/install/nav2_map_server/lib:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager/lib:/home/tifav1/tifav2_ws/install/nav2_behavior_tree/lib:/home/tifav1/tifav2_ws/install/nav2_amcl/lib:/home/tifav1/tifav2_ws/install/nav2_util/lib:/home/tifav1/tifav2_ws/install/nav2_msgs/lib:/home/tifav1/tifav2_ws/install/diffdrive_arduino/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tifav1'), ('OLDPWD', '/home/tifav1/tifav2_ws/src/tifa_data_logger'), ('TERM_PROGRAM_VERSION', '1.125.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-64790e52-1c0b-428b-9bc0-92a5ac3cfa82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/tifav1/tifav2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tifav1'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '38964'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tifav1/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/tifav1/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/bin/remote-cli:/home/tifav1/.local/bin:/home/tifav1/bin:/opt/ros/humble/bin:/home/tifav1/.local/bin:/home/tifav1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fcc02f6362.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/tifav1/tifav2_ws/install/tifa_ws_bridge:/home/tifav1/tifav2_ws/install/tifa_robot_api:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger:/home/tifav1/tifav2_ws/install/tifa_diagnostic_node:/home/tifav1/tifav2_ws/install/tifa_bot:/home/tifav1/tifav2_ws/install/safety_runtime_node:/home/tifav1/tifav2_ws/install/safety_observer_node:/home/tifav1/tifav2_ws/install/rplidar_ros:/home/tifav1/tifav2_ws/install/rf2o_laser_odometry:/home/tifav1/tifav2_ws/install/nav2_bringup:/home/tifav1/tifav2_ws/install/navigation2:/home/tifav1/tifav2_ws/install/nav2_smoother:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller:/home/tifav1/tifav2_ws/install/nav2_graceful_controller:/home/tifav1/tifav2_ws/install/nav2_dwb_controller:/home/tifav1/tifav2_ws/install/nav2_controller:/home/tifav1/tifav2_ws/install/dwb_plugins:/home/tifav1/tifav2_ws/install/dwb_critics:/home/tifav1/tifav2_ws/install/dwb_core:/home/tifav1/tifav2_ws/install/nav_2d_utils:/home/tifav1/tifav2_ws/install/dwb_msgs:/home/tifav1/tifav2_ws/install/nav_2d_msgs:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner:/home/tifav1/tifav2_ws/install/nav2_smac_planner:/home/tifav1/tifav2_ws/install/nav2_route:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller:/home/tifav1/tifav2_ws/install/nav2_planner:/home/tifav1/tifav2_ws/install/nav2_navfn_planner:/home/tifav1/tifav2_ws/install/nav2_mppi_controller:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother:/home/tifav1/tifav2_ws/install/nav2_bt_navigator:/home/tifav1/tifav2_ws/install/nav2_behaviors:/home/tifav1/tifav2_ws/install/nav2_core:/home/tifav1/tifav2_ws/install/nav2_collision_monitor:/home/tifav1/tifav2_ws/install/costmap_queue:/home/tifav1/tifav2_ws/install/nav2_costmap_2d:/home/tifav1/tifav2_ws/install/nav2_voxel_grid:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins:/home/tifav1/tifav2_ws/install/nav2_map_server:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager:/home/tifav1/tifav2_ws/install/nav2_behavior_tree:/home/tifav1/tifav2_ws/install/nav2_amcl:/home/tifav1/tifav2_ws/install/nav2_util:/home/tifav1/tifav2_ws/install/nav2_simple_commander:/home/tifav1/tifav2_ws/install/nav2_msgs:/home/tifav1/tifav2_ws/install/nav2_common:/home/tifav1/tifav2_ws/install/diffdrive_arduino:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/tifav1/tifav2_ws/src/build/tifa_data_logger'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', 'e1fddc10b06a939f9111cde7506949e2'), ('SSH_CONNECTION', '10.188.213.62 54198 10.188.213.159 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/dwb_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/install/nav_2d_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/build/nav2_simple_commander:/home/tifav1/tifav2_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/install/nav2_common/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tifav1/tifav2_ws/install/tifa_ws_bridge:/home/tifav1/tifav2_ws/install/tifa_robot_api:/home/tifav1/tifav2_ws/install/tifa_diagnostic_node:/home/tifav1/tifav2_ws/install/tifa_bot:/home/tifav1/tifav2_ws/install/safety_runtime_node:/home/tifav1/tifav2_ws/install/safety_observer_node:/home/tifav1/tifav2_ws/install/rplidar_ros:/home/tifav1/tifav2_ws/install/rf2o_laser_odometry:/home/tifav1/tifav2_ws/install/nav2_bringup:/home/tifav1/tifav2_ws/install/navigation2:/home/tifav1/tifav2_ws/install/nav2_smoother:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller:/home/tifav1/tifav2_ws/install/nav2_graceful_controller:/home/tifav1/tifav2_ws/install/nav2_dwb_controller:/home/tifav1/tifav2_ws/install/nav2_controller:/home/tifav1/tifav2_ws/install/dwb_plugins:/home/tifav1/tifav2_ws/install/dwb_critics:/home/tifav1/tifav2_ws/install/dwb_core:/home/tifav1/tifav2_ws/install/nav_2d_utils:/home/tifav1/tifav2_ws/install/dwb_msgs:/home/tifav1/tifav2_ws/install/nav_2d_msgs:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner:/home/tifav1/tifav2_ws/install/nav2_smac_planner:/home/tifav1/tifav2_ws/install/nav2_route:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller:/home/tifav1/tifav2_ws/install/nav2_planner:/home/tifav1/tifav2_ws/install/nav2_navfn_planner:/home/tifav1/tifav2_ws/install/nav2_mppi_controller:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother:/home/tifav1/tifav2_ws/install/nav2_bt_navigator:/home/tifav1/tifav2_ws/install/nav2_behaviors:/home/tifav1/tifav2_ws/install/nav2_core:/home/tifav1/tifav2_ws/install/nav2_collision_monitor:/home/tifav1/tifav2_ws/install/costmap_queue:/home/tifav1/tifav2_ws/install/nav2_costmap_2d:/home/tifav1/tifav2_ws/install/nav2_voxel_grid:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins:/home/tifav1/tifav2_ws/install/nav2_map_server:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager:/home/tifav1/tifav2_ws/install/nav2_behavior_tree:/home/tifav1/tifav2_ws/install/nav2_amcl:/home/tifav1/tifav2_ws/install/nav2_util:/home/tifav1/tifav2_ws/install/nav2_msgs:/home/tifav1/tifav2_ws/install/nav2_common:/home/tifav1/tifav2_ws/install/diffdrive_arduino:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger:/home/tifav1/tifav2_ws/install/nav2_simple_commander:/opt/ros/humble')]), 'shell': False}
+[0.197684] (-) TimerEvent: {}
+[0.306934] (-) TimerEvent: {}
+[0.324522] (tifa_data_logger) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.407060] (-) TimerEvent: {}
+[0.507848] (-) TimerEvent: {}
+[0.608614] (-) TimerEvent: {}
+[0.709854] (-) TimerEvent: {}
+[0.810818] (-) TimerEvent: {}
+[0.912336] (-) TimerEvent: {}
+[1.013206] (-) TimerEvent: {}
+[1.114012] (-) TimerEvent: {}
+[1.214817] (-) TimerEvent: {}
+[1.315670] (-) TimerEvent: {}
+[1.366208] (tifa_data_logger) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.415851] (-) TimerEvent: {}
+[1.516634] (-) TimerEvent: {}
+[1.617530] (-) TimerEvent: {}
+[1.661898] (tifa_data_logger) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.678624] (tifa_data_logger) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.717698] (-) TimerEvent: {}
+[1.721230] (tifa_data_logger) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.784226] (tifa_data_logger) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.817955] (-) TimerEvent: {}
+[1.863870] (tifa_data_logger) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.918164] (-) TimerEvent: {}
+[2.019087] (-) TimerEvent: {}
+[2.071016] (tifa_data_logger) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.090771] (tifa_data_logger) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.119291] (-) TimerEvent: {}
+[2.222315] (-) TimerEvent: {}
+[2.324910] (-) TimerEvent: {}
+[2.425648] (-) TimerEvent: {}
+[2.526469] (-) TimerEvent: {}
+[2.627303] (-) TimerEvent: {}
+[2.728106] (-) TimerEvent: {}
+[2.828880] (-) TimerEvent: {}
+[2.929785] (-) TimerEvent: {}
+[3.031076] (-) TimerEvent: {}
+[3.131842] (-) TimerEvent: {}
+[3.232619] (-) TimerEvent: {}
+[3.333422] (-) TimerEvent: {}
+[3.434432] (-) TimerEvent: {}
+[3.536036] (-) TimerEvent: {}
+[3.637931] (-) TimerEvent: {}
+[3.738818] (-) TimerEvent: {}
+[3.747799] (tifa_data_logger) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.839110] (-) TimerEvent: {}
+[3.939920] (-) TimerEvent: {}
+[4.038003] (tifa_data_logger) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[4.040137] (-) TimerEvent: {}
+[4.141918] (-) TimerEvent: {}
+[4.242782] (-) TimerEvent: {}
+[4.343717] (-) TimerEvent: {}
+[4.443057] (tifa_data_logger) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.443973] (-) TimerEvent: {}
+[4.545647] (-) TimerEvent: {}
+[4.646469] (-) TimerEvent: {}
+[4.747356] (-) TimerEvent: {}
+[4.848316] (-) TimerEvent: {}
+[4.949368] (-) TimerEvent: {}
+[5.050350] (-) TimerEvent: {}
+[5.151330] (-) TimerEvent: {}
+[5.252139] (-) TimerEvent: {}
+[5.353000] (-) TimerEvent: {}
+[5.453796] (-) TimerEvent: {}
+[5.554618] (-) TimerEvent: {}
+[5.655464] (-) TimerEvent: {}
+[5.700407] (tifa_data_logger) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.701882] (tifa_data_logger) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[5.704443] (tifa_data_logger) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.717006] (tifa_data_logger) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.736636] (tifa_data_logger) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.737573] (tifa_data_logger) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.750026] (tifa_data_logger) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.755675] (-) TimerEvent: {}
+[5.777139] (tifa_data_logger) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.853154] (tifa_data_logger) StdoutLine: {'line': b'-- Generating done\n'}
+[5.855926] (-) TimerEvent: {}
+[5.876472] (tifa_data_logger) StdoutLine: {'line': b'-- Build files have been written to: /home/tifav1/tifav2_ws/src/build/tifa_data_logger\n'}
+[5.931314] (tifa_data_logger) CommandEnded: {'returncode': 0}
+[5.936566] (tifa_data_logger) JobProgress: {'identifier': 'tifa_data_logger', 'progress': 'build'}
+[5.938745] (tifa_data_logger) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tifav1/tifav2_ws/src/build/tifa_data_logger', '--', '-j4', '-l4'], 'cwd': '/home/tifav1/tifav2_ws/src/build/tifa_data_logger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tifav1'), ('SSH_CLIENT', '10.188.213.62 54198 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/tifav1/tifav2_ws/install/nav2_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller/lib:/home/tifav1/tifav2_ws/install/nav2_graceful_controller/lib:/home/tifav1/tifav2_ws/install/nav2_controller/lib:/home/tifav1/tifav2_ws/install/dwb_plugins/lib:/home/tifav1/tifav2_ws/install/dwb_critics/lib:/home/tifav1/tifav2_ws/install/dwb_core/lib:/home/tifav1/tifav2_ws/install/nav_2d_utils/lib:/home/tifav1/tifav2_ws/install/dwb_msgs/lib:/home/tifav1/tifav2_ws/install/nav_2d_msgs/lib:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower/lib:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner/lib:/home/tifav1/tifav2_ws/install/nav2_smac_planner/lib:/home/tifav1/tifav2_ws/install/nav2_route/lib:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller/lib:/home/tifav1/tifav2_ws/install/nav2_planner/lib:/home/tifav1/tifav2_ws/install/nav2_navfn_planner/lib:/home/tifav1/tifav2_ws/install/nav2_mppi_controller/lib:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_bt_navigator/lib:/home/tifav1/tifav2_ws/install/nav2_behaviors/lib:/home/tifav1/tifav2_ws/install/nav2_collision_monitor/lib:/home/tifav1/tifav2_ws/install/costmap_queue/lib:/home/tifav1/tifav2_ws/install/nav2_costmap_2d/lib:/home/tifav1/tifav2_ws/install/nav2_voxel_grid/lib:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins/lib:/home/tifav1/tifav2_ws/install/nav2_map_server/lib:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager/lib:/home/tifav1/tifav2_ws/install/nav2_behavior_tree/lib:/home/tifav1/tifav2_ws/install/nav2_amcl/lib:/home/tifav1/tifav2_ws/install/nav2_util/lib:/home/tifav1/tifav2_ws/install/nav2_msgs/lib:/home/tifav1/tifav2_ws/install/diffdrive_arduino/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tifav1'), ('OLDPWD', '/home/tifav1/tifav2_ws/src/tifa_data_logger'), ('TERM_PROGRAM_VERSION', '1.125.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-64790e52-1c0b-428b-9bc0-92a5ac3cfa82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/tifav1/tifav2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tifav1'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '38964'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tifav1/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/tifav1/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/bin/remote-cli:/home/tifav1/.local/bin:/home/tifav1/bin:/opt/ros/humble/bin:/home/tifav1/.local/bin:/home/tifav1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fcc02f6362.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/tifav1/tifav2_ws/install/tifa_ws_bridge:/home/tifav1/tifav2_ws/install/tifa_robot_api:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger:/home/tifav1/tifav2_ws/install/tifa_diagnostic_node:/home/tifav1/tifav2_ws/install/tifa_bot:/home/tifav1/tifav2_ws/install/safety_runtime_node:/home/tifav1/tifav2_ws/install/safety_observer_node:/home/tifav1/tifav2_ws/install/rplidar_ros:/home/tifav1/tifav2_ws/install/rf2o_laser_odometry:/home/tifav1/tifav2_ws/install/nav2_bringup:/home/tifav1/tifav2_ws/install/navigation2:/home/tifav1/tifav2_ws/install/nav2_smoother:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller:/home/tifav1/tifav2_ws/install/nav2_graceful_controller:/home/tifav1/tifav2_ws/install/nav2_dwb_controller:/home/tifav1/tifav2_ws/install/nav2_controller:/home/tifav1/tifav2_ws/install/dwb_plugins:/home/tifav1/tifav2_ws/install/dwb_critics:/home/tifav1/tifav2_ws/install/dwb_core:/home/tifav1/tifav2_ws/install/nav_2d_utils:/home/tifav1/tifav2_ws/install/dwb_msgs:/home/tifav1/tifav2_ws/install/nav_2d_msgs:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner:/home/tifav1/tifav2_ws/install/nav2_smac_planner:/home/tifav1/tifav2_ws/install/nav2_route:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller:/home/tifav1/tifav2_ws/install/nav2_planner:/home/tifav1/tifav2_ws/install/nav2_navfn_planner:/home/tifav1/tifav2_ws/install/nav2_mppi_controller:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother:/home/tifav1/tifav2_ws/install/nav2_bt_navigator:/home/tifav1/tifav2_ws/install/nav2_behaviors:/home/tifav1/tifav2_ws/install/nav2_core:/home/tifav1/tifav2_ws/install/nav2_collision_monitor:/home/tifav1/tifav2_ws/install/costmap_queue:/home/tifav1/tifav2_ws/install/nav2_costmap_2d:/home/tifav1/tifav2_ws/install/nav2_voxel_grid:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins:/home/tifav1/tifav2_ws/install/nav2_map_server:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager:/home/tifav1/tifav2_ws/install/nav2_behavior_tree:/home/tifav1/tifav2_ws/install/nav2_amcl:/home/tifav1/tifav2_ws/install/nav2_util:/home/tifav1/tifav2_ws/install/nav2_simple_commander:/home/tifav1/tifav2_ws/install/nav2_msgs:/home/tifav1/tifav2_ws/install/nav2_common:/home/tifav1/tifav2_ws/install/diffdrive_arduino:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/tifav1/tifav2_ws/src/build/tifa_data_logger'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', 'e1fddc10b06a939f9111cde7506949e2'), ('SSH_CONNECTION', '10.188.213.62 54198 10.188.213.159 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/dwb_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/install/nav_2d_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/build/nav2_simple_commander:/home/tifav1/tifav2_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/install/nav2_common/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tifav1/tifav2_ws/install/tifa_ws_bridge:/home/tifav1/tifav2_ws/install/tifa_robot_api:/home/tifav1/tifav2_ws/install/tifa_diagnostic_node:/home/tifav1/tifav2_ws/install/tifa_bot:/home/tifav1/tifav2_ws/install/safety_runtime_node:/home/tifav1/tifav2_ws/install/safety_observer_node:/home/tifav1/tifav2_ws/install/rplidar_ros:/home/tifav1/tifav2_ws/install/rf2o_laser_odometry:/home/tifav1/tifav2_ws/install/nav2_bringup:/home/tifav1/tifav2_ws/install/navigation2:/home/tifav1/tifav2_ws/install/nav2_smoother:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller:/home/tifav1/tifav2_ws/install/nav2_graceful_controller:/home/tifav1/tifav2_ws/install/nav2_dwb_controller:/home/tifav1/tifav2_ws/install/nav2_controller:/home/tifav1/tifav2_ws/install/dwb_plugins:/home/tifav1/tifav2_ws/install/dwb_critics:/home/tifav1/tifav2_ws/install/dwb_core:/home/tifav1/tifav2_ws/install/nav_2d_utils:/home/tifav1/tifav2_ws/install/dwb_msgs:/home/tifav1/tifav2_ws/install/nav_2d_msgs:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner:/home/tifav1/tifav2_ws/install/nav2_smac_planner:/home/tifav1/tifav2_ws/install/nav2_route:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller:/home/tifav1/tifav2_ws/install/nav2_planner:/home/tifav1/tifav2_ws/install/nav2_navfn_planner:/home/tifav1/tifav2_ws/install/nav2_mppi_controller:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother:/home/tifav1/tifav2_ws/install/nav2_bt_navigator:/home/tifav1/tifav2_ws/install/nav2_behaviors:/home/tifav1/tifav2_ws/install/nav2_core:/home/tifav1/tifav2_ws/install/nav2_collision_monitor:/home/tifav1/tifav2_ws/install/costmap_queue:/home/tifav1/tifav2_ws/install/nav2_costmap_2d:/home/tifav1/tifav2_ws/install/nav2_voxel_grid:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins:/home/tifav1/tifav2_ws/install/nav2_map_server:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager:/home/tifav1/tifav2_ws/install/nav2_behavior_tree:/home/tifav1/tifav2_ws/install/nav2_amcl:/home/tifav1/tifav2_ws/install/nav2_util:/home/tifav1/tifav2_ws/install/nav2_msgs:/home/tifav1/tifav2_ws/install/nav2_common:/home/tifav1/tifav2_ws/install/diffdrive_arduino:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger:/home/tifav1/tifav2_ws/install/nav2_simple_commander:/opt/ros/humble')]), 'shell': False}
+[5.956114] (-) TimerEvent: {}
+[6.056857] (-) TimerEvent: {}
+[6.157607] (-) TimerEvent: {}
+[6.258659] (-) TimerEvent: {}
+[6.359582] (-) TimerEvent: {}
+[6.460464] (-) TimerEvent: {}
+[6.561462] (-) TimerEvent: {}
+[6.602398] (tifa_data_logger) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/tifa_data_logger.dir/src/goal_maker_node.cpp.o\x1b[0m\n'}
+[6.663872] (-) TimerEvent: {}
+[6.764853] (-) TimerEvent: {}
+[6.865734] (-) TimerEvent: {}
+[6.966711] (-) TimerEvent: {}
+[7.067541] (-) TimerEvent: {}
+[7.168431] (-) TimerEvent: {}
+[7.269243] (-) TimerEvent: {}
+[7.370114] (-) TimerEvent: {}
+[7.470974] (-) TimerEvent: {}
+[7.571711] (-) TimerEvent: {}
+[7.672437] (-) TimerEvent: {}
+[7.773162] (-) TimerEvent: {}
+[7.873889] (-) TimerEvent: {}
+[7.975847] (-) TimerEvent: {}
+[8.076716] (-) TimerEvent: {}
+[8.177907] (-) TimerEvent: {}
+[8.279091] (-) TimerEvent: {}
+[8.381692] (-) TimerEvent: {}
+[8.483432] (-) TimerEvent: {}
+[8.584283] (-) TimerEvent: {}
+[8.685062] (-) TimerEvent: {}
+[8.785917] (-) TimerEvent: {}
+[8.886882] (-) TimerEvent: {}
+[8.987860] (-) TimerEvent: {}
+[9.088733] (-) TimerEvent: {}
+[9.189671] (-) TimerEvent: {}
+[9.290825] (-) TimerEvent: {}
+[9.391864] (-) TimerEvent: {}
+[9.492763] (-) TimerEvent: {}
+[9.594353] (-) TimerEvent: {}
+[9.696092] (-) TimerEvent: {}
+[9.797048] (-) TimerEvent: {}
+[9.898085] (-) TimerEvent: {}
+[9.999022] (-) TimerEvent: {}
+[10.099914] (-) TimerEvent: {}
+[10.202139] (-) TimerEvent: {}
+[10.303203] (-) TimerEvent: {}
+[10.404167] (-) TimerEvent: {}
+[10.505094] (-) TimerEvent: {}
+[10.606137] (-) TimerEvent: {}
+[10.707101] (-) TimerEvent: {}
+[10.808204] (-) TimerEvent: {}
+[10.910112] (-) TimerEvent: {}
+[11.011041] (-) TimerEvent: {}
+[11.112009] (-) TimerEvent: {}
+[11.220113] (-) TimerEvent: {}
+[11.320997] (-) TimerEvent: {}
+[11.421866] (-) TimerEvent: {}
+[11.522703] (-) TimerEvent: {}
+[11.623683] (-) TimerEvent: {}
+[11.724746] (-) TimerEvent: {}
+[11.825834] (-) TimerEvent: {}
+[11.931145] (-) TimerEvent: {}
+[12.035084] (-) TimerEvent: {}
+[12.135896] (-) TimerEvent: {}
+[12.237017] (-) TimerEvent: {}
+[12.338133] (-) TimerEvent: {}
+[12.439171] (-) TimerEvent: {}
+[12.540171] (-) TimerEvent: {}
+[12.641213] (-) TimerEvent: {}
+[12.742069] (-) TimerEvent: {}
+[12.843045] (-) TimerEvent: {}
+[12.944008] (-) TimerEvent: {}
+[13.044955] (-) TimerEvent: {}
+[13.145849] (-) TimerEvent: {}
+[13.247107] (-) TimerEvent: {}
+[13.348078] (-) TimerEvent: {}
+[13.449039] (-) TimerEvent: {}
+[13.550044] (-) TimerEvent: {}
+[13.651170] (-) TimerEvent: {}
+[13.752136] (-) TimerEvent: {}
+[13.853184] (-) TimerEvent: {}
+[13.954256] (-) TimerEvent: {}
+[14.055208] (-) TimerEvent: {}
+[14.156079] (-) TimerEvent: {}
+[14.257631] (-) TimerEvent: {}
+[14.358511] (-) TimerEvent: {}
+[14.461736] (-) TimerEvent: {}
+[14.563543] (-) TimerEvent: {}
+[14.665557] (-) TimerEvent: {}
+[14.769815] (-) TimerEvent: {}
+[14.870896] (-) TimerEvent: {}
+[14.971948] (-) TimerEvent: {}
+[15.072785] (-) TimerEvent: {}
+[15.175140] (-) TimerEvent: {}
+[15.276040] (-) TimerEvent: {}
+[15.376906] (-) TimerEvent: {}
+[15.477830] (-) TimerEvent: {}
+[15.578809] (-) TimerEvent: {}
+[15.679851] (-) TimerEvent: {}
+[15.780759] (-) TimerEvent: {}
+[15.881597] (-) TimerEvent: {}
+[15.982465] (-) TimerEvent: {}
+[16.083420] (-) TimerEvent: {}
+[16.184326] (-) TimerEvent: {}
+[16.285209] (-) TimerEvent: {}
+[16.386087] (-) TimerEvent: {}
+[16.487089] (-) TimerEvent: {}
+[16.587993] (-) TimerEvent: {}
+[16.688864] (-) TimerEvent: {}
+[16.789784] (-) TimerEvent: {}
+[16.890959] (-) TimerEvent: {}
+[16.991870] (-) TimerEvent: {}
+[17.092835] (-) TimerEvent: {}
+[17.193685] (-) TimerEvent: {}
+[17.294604] (-) TimerEvent: {}
+[17.395560] (-) TimerEvent: {}
+[17.499120] (-) TimerEvent: {}
+[17.600024] (-) TimerEvent: {}
+[17.700824] (-) TimerEvent: {}
+[17.806245] (-) TimerEvent: {}
+[17.907189] (-) TimerEvent: {}
+[18.008003] (-) TimerEvent: {}
+[18.108754] (-) TimerEvent: {}
+[18.209544] (-) TimerEvent: {}
+[18.310337] (-) TimerEvent: {}
+[18.411259] (-) TimerEvent: {}
+[18.512167] (-) TimerEvent: {}
+[18.613044] (-) TimerEvent: {}
+[18.716255] (-) TimerEvent: {}
+[18.817093] (-) TimerEvent: {}
+[18.918052] (-) TimerEvent: {}
+[19.019045] (-) TimerEvent: {}
+[19.119985] (-) TimerEvent: {}
+[19.221138] (-) TimerEvent: {}
+[19.322111] (-) TimerEvent: {}
+[19.423096] (-) TimerEvent: {}
+[19.524055] (-) TimerEvent: {}
+[19.624944] (-) TimerEvent: {}
+[19.725975] (-) TimerEvent: {}
+[19.826894] (-) TimerEvent: {}
+[19.927908] (-) TimerEvent: {}
+[20.028865] (-) TimerEvent: {}
+[20.129842] (-) TimerEvent: {}
+[20.230753] (-) TimerEvent: {}
+[20.331667] (-) TimerEvent: {}
+[20.433502] (-) TimerEvent: {}
+[20.534555] (-) TimerEvent: {}
+[20.639197] (-) TimerEvent: {}
+[20.740187] (-) TimerEvent: {}
+[20.841199] (-) TimerEvent: {}
+[20.942240] (-) TimerEvent: {}
+[21.043530] (-) TimerEvent: {}
+[21.145027] (-) TimerEvent: {}
+[21.246006] (-) TimerEvent: {}
+[21.347074] (-) TimerEvent: {}
+[21.448136] (-) TimerEvent: {}
+[21.549036] (-) TimerEvent: {}
+[21.649848] (-) TimerEvent: {}
+[21.750708] (-) TimerEvent: {}
+[21.851763] (-) TimerEvent: {}
+[21.952722] (-) TimerEvent: {}
+[22.053660] (-) TimerEvent: {}
+[22.154383] (-) TimerEvent: {}
+[22.255297] (-) TimerEvent: {}
+[22.356148] (-) TimerEvent: {}
+[22.456916] (-) TimerEvent: {}
+[22.557812] (-) TimerEvent: {}
+[22.658770] (-) TimerEvent: {}
+[22.759685] (-) TimerEvent: {}
+[22.860449] (-) TimerEvent: {}
+[22.961285] (-) TimerEvent: {}
+[23.062181] (-) TimerEvent: {}
+[23.163460] (-) TimerEvent: {}
+[23.264831] (-) TimerEvent: {}
+[23.365976] (-) TimerEvent: {}
+[23.466946] (-) TimerEvent: {}
+[23.567674] (-) TimerEvent: {}
+[23.668498] (-) TimerEvent: {}
+[23.769728] (-) TimerEvent: {}
+[23.870735] (-) TimerEvent: {}
+[23.971713] (-) TimerEvent: {}
+[24.072671] (-) TimerEvent: {}
+[24.173610] (-) TimerEvent: {}
+[24.274429] (-) TimerEvent: {}
+[24.375459] (-) TimerEvent: {}
+[24.476328] (-) TimerEvent: {}
+[24.577546] (-) TimerEvent: {}
+[24.679595] (-) TimerEvent: {}
+[24.781179] (-) TimerEvent: {}
+[24.883108] (-) TimerEvent: {}
+[24.989289] (-) TimerEvent: {}
+[25.094744] (-) TimerEvent: {}
+[25.195738] (-) TimerEvent: {}
+[25.296688] (-) TimerEvent: {}
+[25.398368] (-) TimerEvent: {}
+[25.499324] (-) TimerEvent: {}
+[25.600181] (-) TimerEvent: {}
+[25.701102] (-) TimerEvent: {}
+[25.801998] (-) TimerEvent: {}
+[25.902849] (-) TimerEvent: {}
+[26.003805] (-) TimerEvent: {}
+[26.104597] (-) TimerEvent: {}
+[26.205514] (-) TimerEvent: {}
+[26.306391] (-) TimerEvent: {}
+[26.407203] (-) TimerEvent: {}
+[26.508022] (-) TimerEvent: {}
+[26.608916] (-) TimerEvent: {}
+[26.710063] (-) TimerEvent: {}
+[26.811078] (-) TimerEvent: {}
+[26.912126] (-) TimerEvent: {}
+[27.013138] (-) TimerEvent: {}
+[27.114390] (-) TimerEvent: {}
+[27.219361] (-) TimerEvent: {}
+[27.323115] (-) TimerEvent: {}
+[27.423994] (-) TimerEvent: {}
+[27.527412] (-) TimerEvent: {}
+[27.628394] (-) TimerEvent: {}
+[27.729389] (-) TimerEvent: {}
+[27.830268] (-) TimerEvent: {}
+[27.931191] (-) TimerEvent: {}
+[28.032184] (-) TimerEvent: {}
+[28.133074] (-) TimerEvent: {}
+[28.233933] (-) TimerEvent: {}
+[28.334833] (-) TimerEvent: {}
+[28.435723] (-) TimerEvent: {}
+[28.536553] (-) TimerEvent: {}
+[28.637429] (-) TimerEvent: {}
+[28.738393] (-) TimerEvent: {}
+[28.839850] (-) TimerEvent: {}
+[28.940913] (-) TimerEvent: {}
+[29.042302] (-) TimerEvent: {}
+[29.143487] (-) TimerEvent: {}
+[29.244711] (-) TimerEvent: {}
+[29.345590] (-) TimerEvent: {}
+[29.446531] (-) TimerEvent: {}
+[29.547508] (-) TimerEvent: {}
+[29.648633] (-) TimerEvent: {}
+[29.749612] (-) TimerEvent: {}
+[29.850487] (-) TimerEvent: {}
+[29.951502] (-) TimerEvent: {}
+[30.057664] (-) TimerEvent: {}
+[30.158742] (-) TimerEvent: {}
+[30.259604] (-) TimerEvent: {}
+[30.360508] (-) TimerEvent: {}
+[30.464162] (-) TimerEvent: {}
+[30.565143] (-) TimerEvent: {}
+[30.667294] (-) TimerEvent: {}
+[30.768058] (-) TimerEvent: {}
+[30.868932] (-) TimerEvent: {}
+[30.970761] (-) TimerEvent: {}
+[31.071777] (-) TimerEvent: {}
+[31.172751] (-) TimerEvent: {}
+[31.273661] (-) TimerEvent: {}
+[31.374664] (-) TimerEvent: {}
+[31.475611] (-) TimerEvent: {}
+[31.576415] (-) TimerEvent: {}
+[31.677263] (-) TimerEvent: {}
+[31.778141] (-) TimerEvent: {}
+[31.879092] (-) TimerEvent: {}
+[31.979969] (-) TimerEvent: {}
+[32.080952] (-) TimerEvent: {}
+[32.181802] (-) TimerEvent: {}
+[32.282739] (-) TimerEvent: {}
+[32.383602] (-) TimerEvent: {}
+[32.484448] (-) TimerEvent: {}
+[32.585302] (-) TimerEvent: {}
+[32.686286] (-) TimerEvent: {}
+[32.787254] (-) TimerEvent: {}
+[32.888248] (-) TimerEvent: {}
+[32.989017] (-) TimerEvent: {}
+[33.089920] (-) TimerEvent: {}
+[33.190882] (-) TimerEvent: {}
+[33.291793] (-) TimerEvent: {}
+[33.392729] (-) TimerEvent: {}
+[33.493647] (-) TimerEvent: {}
+[33.594518] (-) TimerEvent: {}
+[33.695460] (-) TimerEvent: {}
+[33.796364] (-) TimerEvent: {}
+[33.899497] (-) TimerEvent: {}
+[34.000373] (-) TimerEvent: {}
+[34.101476] (-) TimerEvent: {}
+[34.202349] (-) TimerEvent: {}
+[34.303199] (-) TimerEvent: {}
+[34.404152] (-) TimerEvent: {}
+[34.505012] (-) TimerEvent: {}
+[34.605948] (-) TimerEvent: {}
+[34.706793] (-) TimerEvent: {}
+[34.807795] (-) TimerEvent: {}
+[34.908725] (-) TimerEvent: {}
+[35.009581] (-) TimerEvent: {}
+[35.110537] (-) TimerEvent: {}
+[35.212098] (-) TimerEvent: {}
+[35.312953] (-) TimerEvent: {}
+[35.413866] (-) TimerEvent: {}
+[35.515015] (-) TimerEvent: {}
+[35.615902] (-) TimerEvent: {}
+[35.716878] (-) TimerEvent: {}
+[35.817777] (-) TimerEvent: {}
+[35.918677] (-) TimerEvent: {}
+[36.020339] (-) TimerEvent: {}
+[36.121414] (-) TimerEvent: {}
+[36.222407] (-) TimerEvent: {}
+[36.323558] (-) TimerEvent: {}
+[36.424465] (-) TimerEvent: {}
+[36.436960] (tifa_data_logger) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable tifa_data_logger\x1b[0m\n'}
+[36.524686] (-) TimerEvent: {}
+[36.626205] (-) TimerEvent: {}
+[36.727387] (-) TimerEvent: {}
+[36.828574] (-) TimerEvent: {}
+[36.929782] (-) TimerEvent: {}
+[37.031265] (-) TimerEvent: {}
+[37.132450] (-) TimerEvent: {}
+[37.233923] (-) TimerEvent: {}
+[37.335471] (-) TimerEvent: {}
+[37.436763] (-) TimerEvent: {}
+[37.538312] (-) TimerEvent: {}
+[37.639521] (-) TimerEvent: {}
+[37.740599] (-) TimerEvent: {}
+[37.841390] (-) TimerEvent: {}
+[37.942195] (-) TimerEvent: {}
+[38.026463] (tifa_data_logger) StdoutLine: {'line': b'[100%] Built target tifa_data_logger\n'}
+[38.043192] (-) TimerEvent: {}
+[38.139720] (tifa_data_logger) CommandEnded: {'returncode': 0}
+[38.142340] (tifa_data_logger) JobProgress: {'identifier': 'tifa_data_logger', 'progress': 'install'}
+[38.148252] (-) TimerEvent: {}
+[38.245677] (tifa_data_logger) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tifav1/tifav2_ws/src/build/tifa_data_logger'], 'cwd': '/home/tifav1/tifav2_ws/src/build/tifa_data_logger', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'tifav1'), ('SSH_CLIENT', '10.188.213.62 54198 22'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/tifav1/tifav2_ws/install/nav2_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller/lib:/home/tifav1/tifav2_ws/install/nav2_graceful_controller/lib:/home/tifav1/tifav2_ws/install/nav2_controller/lib:/home/tifav1/tifav2_ws/install/dwb_plugins/lib:/home/tifav1/tifav2_ws/install/dwb_critics/lib:/home/tifav1/tifav2_ws/install/dwb_core/lib:/home/tifav1/tifav2_ws/install/nav_2d_utils/lib:/home/tifav1/tifav2_ws/install/dwb_msgs/lib:/home/tifav1/tifav2_ws/install/nav_2d_msgs/lib:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower/lib:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner/lib:/home/tifav1/tifav2_ws/install/nav2_smac_planner/lib:/home/tifav1/tifav2_ws/install/nav2_route/lib:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller/lib:/home/tifav1/tifav2_ws/install/nav2_planner/lib:/home/tifav1/tifav2_ws/install/nav2_navfn_planner/lib:/home/tifav1/tifav2_ws/install/nav2_mppi_controller/lib:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_bt_navigator/lib:/home/tifav1/tifav2_ws/install/nav2_behaviors/lib:/home/tifav1/tifav2_ws/install/nav2_collision_monitor/lib:/home/tifav1/tifav2_ws/install/costmap_queue/lib:/home/tifav1/tifav2_ws/install/nav2_costmap_2d/lib:/home/tifav1/tifav2_ws/install/nav2_voxel_grid/lib:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother/lib:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins/lib:/home/tifav1/tifav2_ws/install/nav2_map_server/lib:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager/lib:/home/tifav1/tifav2_ws/install/nav2_behavior_tree/lib:/home/tifav1/tifav2_ws/install/nav2_amcl/lib:/home/tifav1/tifav2_ws/install/nav2_util/lib:/home/tifav1/tifav2_ws/install/nav2_msgs/lib:/home/tifav1/tifav2_ws/install/diffdrive_arduino/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/tifav1'), ('OLDPWD', '/home/tifav1/tifav2_ws/src/tifa_data_logger'), ('TERM_PROGRAM_VERSION', '1.125.1'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-64790e52-1c0b-428b-9bc0-92a5ac3cfa82.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/tifav1/tifav2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tifav1'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '38964'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tifav1/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/tifav1/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/tifav1/.vscode-server/cli/servers/Stable-fcf604774b9f2674b473065736ee75077e256353/server/bin/remote-cli:/home/tifav1/.local/bin:/home/tifav1/bin:/opt/ros/humble/bin:/home/tifav1/.local/bin:/home/tifav1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-fcc02f6362.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/tifav1/tifav2_ws/install/tifa_ws_bridge:/home/tifav1/tifav2_ws/install/tifa_robot_api:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger:/home/tifav1/tifav2_ws/install/tifa_diagnostic_node:/home/tifav1/tifav2_ws/install/tifa_bot:/home/tifav1/tifav2_ws/install/safety_runtime_node:/home/tifav1/tifav2_ws/install/safety_observer_node:/home/tifav1/tifav2_ws/install/rplidar_ros:/home/tifav1/tifav2_ws/install/rf2o_laser_odometry:/home/tifav1/tifav2_ws/install/nav2_bringup:/home/tifav1/tifav2_ws/install/navigation2:/home/tifav1/tifav2_ws/install/nav2_smoother:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller:/home/tifav1/tifav2_ws/install/nav2_graceful_controller:/home/tifav1/tifav2_ws/install/nav2_dwb_controller:/home/tifav1/tifav2_ws/install/nav2_controller:/home/tifav1/tifav2_ws/install/dwb_plugins:/home/tifav1/tifav2_ws/install/dwb_critics:/home/tifav1/tifav2_ws/install/dwb_core:/home/tifav1/tifav2_ws/install/nav_2d_utils:/home/tifav1/tifav2_ws/install/dwb_msgs:/home/tifav1/tifav2_ws/install/nav_2d_msgs:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner:/home/tifav1/tifav2_ws/install/nav2_smac_planner:/home/tifav1/tifav2_ws/install/nav2_route:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller:/home/tifav1/tifav2_ws/install/nav2_planner:/home/tifav1/tifav2_ws/install/nav2_navfn_planner:/home/tifav1/tifav2_ws/install/nav2_mppi_controller:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother:/home/tifav1/tifav2_ws/install/nav2_bt_navigator:/home/tifav1/tifav2_ws/install/nav2_behaviors:/home/tifav1/tifav2_ws/install/nav2_core:/home/tifav1/tifav2_ws/install/nav2_collision_monitor:/home/tifav1/tifav2_ws/install/costmap_queue:/home/tifav1/tifav2_ws/install/nav2_costmap_2d:/home/tifav1/tifav2_ws/install/nav2_voxel_grid:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins:/home/tifav1/tifav2_ws/install/nav2_map_server:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager:/home/tifav1/tifav2_ws/install/nav2_behavior_tree:/home/tifav1/tifav2_ws/install/nav2_amcl:/home/tifav1/tifav2_ws/install/nav2_util:/home/tifav1/tifav2_ws/install/nav2_simple_commander:/home/tifav1/tifav2_ws/install/nav2_msgs:/home/tifav1/tifav2_ws/install/nav2_common:/home/tifav1/tifav2_ws/install/diffdrive_arduino:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/tifav1/tifav2_ws/src/build/tifa_data_logger'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', 'e1fddc10b06a939f9111cde7506949e2'), ('SSH_CONNECTION', '10.188.213.62 54198 10.188.213.159 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/dwb_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/install/nav_2d_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/build/nav2_simple_commander:/home/tifav1/tifav2_ws/install/nav2_simple_commander/lib/python3.10/site-packages:/home/tifav1/tifav2_ws/install/nav2_msgs/local/lib/python3.10/dist-packages:/home/tifav1/tifav2_ws/install/nav2_common/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/tifav1/tifav2_ws/install/tifa_ws_bridge:/home/tifav1/tifav2_ws/install/tifa_robot_api:/home/tifav1/tifav2_ws/install/tifa_diagnostic_node:/home/tifav1/tifav2_ws/install/tifa_bot:/home/tifav1/tifav2_ws/install/safety_runtime_node:/home/tifav1/tifav2_ws/install/safety_observer_node:/home/tifav1/tifav2_ws/install/rplidar_ros:/home/tifav1/tifav2_ws/install/rf2o_laser_odometry:/home/tifav1/tifav2_ws/install/nav2_bringup:/home/tifav1/tifav2_ws/install/navigation2:/home/tifav1/tifav2_ws/install/nav2_smoother:/home/tifav1/tifav2_ws/install/nav2_rotation_shim_controller:/home/tifav1/tifav2_ws/install/nav2_graceful_controller:/home/tifav1/tifav2_ws/install/nav2_dwb_controller:/home/tifav1/tifav2_ws/install/nav2_controller:/home/tifav1/tifav2_ws/install/dwb_plugins:/home/tifav1/tifav2_ws/install/dwb_critics:/home/tifav1/tifav2_ws/install/dwb_core:/home/tifav1/tifav2_ws/install/nav_2d_utils:/home/tifav1/tifav2_ws/install/dwb_msgs:/home/tifav1/tifav2_ws/install/nav_2d_msgs:/home/tifav1/tifav2_ws/install/nav2_waypoint_follower:/home/tifav1/tifav2_ws/install/nav2_theta_star_planner:/home/tifav1/tifav2_ws/install/nav2_smac_planner:/home/tifav1/tifav2_ws/install/nav2_route:/home/tifav1/tifav2_ws/install/nav2_regulated_pure_pursuit_controller:/home/tifav1/tifav2_ws/install/nav2_planner:/home/tifav1/tifav2_ws/install/nav2_navfn_planner:/home/tifav1/tifav2_ws/install/nav2_mppi_controller:/home/tifav1/tifav2_ws/install/nav2_constrained_smoother:/home/tifav1/tifav2_ws/install/nav2_bt_navigator:/home/tifav1/tifav2_ws/install/nav2_behaviors:/home/tifav1/tifav2_ws/install/nav2_core:/home/tifav1/tifav2_ws/install/nav2_collision_monitor:/home/tifav1/tifav2_ws/install/costmap_queue:/home/tifav1/tifav2_ws/install/nav2_costmap_2d:/home/tifav1/tifav2_ws/install/nav2_voxel_grid:/home/tifav1/tifav2_ws/install/nav2_velocity_smoother:/home/tifav1/tifav2_ws/install/nav2_rviz_plugins:/home/tifav1/tifav2_ws/install/nav2_map_server:/home/tifav1/tifav2_ws/install/nav2_lifecycle_manager:/home/tifav1/tifav2_ws/install/nav2_behavior_tree:/home/tifav1/tifav2_ws/install/nav2_amcl:/home/tifav1/tifav2_ws/install/nav2_util:/home/tifav1/tifav2_ws/install/nav2_msgs:/home/tifav1/tifav2_ws/install/nav2_common:/home/tifav1/tifav2_ws/install/diffdrive_arduino:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger_v2:/home/tifav1/tifav2_ws/install/tifa_gsheet_logger:/home/tifav1/tifav2_ws/install/nav2_simple_commander:/opt/ros/humble')]), 'shell': False}
+[38.249355] (-) TimerEvent: {}
+[38.338215] (tifa_data_logger) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[38.340111] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/lib/tifa_data_logger/tifa_data_logger\n'}
+[38.349601] (-) TimerEvent: {}
+[38.352196] (tifa_data_logger) StdoutLine: {'line': b'-- Set runtime path of "/home/tifav1/tifav2_ws/src/install/tifa_data_logger/lib/tifa_data_logger/tifa_data_logger" to ""\n'}
+[38.353805] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/ament_index/resource_index/package_run_dependencies/tifa_data_logger\n'}
+[38.357206] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/ament_index/resource_index/parent_prefix_path/tifa_data_logger\n'}
+[38.358949] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/ament_prefix_path.sh\n'}
+[38.360826] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/ament_prefix_path.dsv\n'}
+[38.366935] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/path.sh\n'}
+[38.367625] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/environment/path.dsv\n'}
+[38.368101] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.bash\n'}
+[38.368709] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.sh\n'}
+[38.370315] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.zsh\n'}
+[38.372618] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/local_setup.dsv\n'}
+[38.374065] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/package.dsv\n'}
+[38.376355] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/ament_index/resource_index/packages/tifa_data_logger\n'}
+[38.378841] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/cmake/tifa_data_loggerConfig.cmake\n'}
+[38.380837] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/cmake/tifa_data_loggerConfig-version.cmake\n'}
+[38.383144] (tifa_data_logger) StdoutLine: {'line': b'-- Installing: /home/tifav1/tifav2_ws/src/install/tifa_data_logger/share/tifa_data_logger/package.xml\n'}
+[38.411682] (tifa_data_logger) CommandEnded: {'returncode': 0}
+[38.458135] (-) TimerEvent: {}
+[38.561320] (-) TimerEvent: {}
+[38.571333] (tifa_data_logger) JobEnded: {'identifier': 'tifa_data_logger', 'rc': 0}
+[38.574876] (-) EventReactorShutdown: {}

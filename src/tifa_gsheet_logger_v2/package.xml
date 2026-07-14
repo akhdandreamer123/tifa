@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>tifa_gsheet_logger_v2</name>
+  <version>2.0.0</version>
+  <description>
+    TIFA Google Sheets Logger v2 — logging data pengujian navigasi AMR
+    langsung ke Google Sheets secara real-time, dengan integrasi battery
+    otomatis dari /tifa/sensor/battery.
+  </description>
+  <maintainer email="kiki@diagonal-robotics.com">Rifqy Fachrizi</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>action_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
