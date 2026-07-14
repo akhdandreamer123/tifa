@@ -6,3 +6,8 @@
 	path = src/navigation2
 	url = https://github.com/ros-navigation/navigation2.git
 	branch = humble
+
+[submodule "src/rf2o_laser_odometry"]
+	path = src/rf2o_laser_odometry
+	url = https://github.com/MAPIRlab/rf2o_laser_odometry.git
+	branch = ros2
