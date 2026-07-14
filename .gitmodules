@@ -1,3 +1,8 @@
 [submodule "src/diffdrive_arduino"]
 	path = src/diffdrive_arduino
 	url = https://github.com/joshnewans/diffdrive_arduino.git
+
+[submodule "src/navigation2"]
+	path = src/navigation2
+	url = https://github.com/ros-navigation/navigation2.git
+	branch = humble
